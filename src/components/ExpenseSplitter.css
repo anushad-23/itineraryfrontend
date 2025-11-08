@@ -1,0 +1,89 @@
+.expense-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #0b7285;
+  text-align: center;
+}
+
+.section {
+  margin-top: 25px;
+}
+
+.member-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.member-input input {
+  flex: 1;
+  padding: 8px;
+}
+
+.member-input button {
+  background: #0b7285;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.member-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.member-chip {
+  background: #d1f7ff;
+  padding: 5px 10px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.member-chip button {
+  border: none;
+  background: none;
+  color: red;
+  cursor: pointer;
+}
+
+.expense-form input,
+.expense-form select {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.split-list {
+  margin: 10px 0;
+}
+
+.add-btn {
+  background: #0b7285;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.expense-card {
+  background: #f8f9fa;
+  padding: 10px;
+  margin-top: 10px;
+  border-left: 4px solid #0b7285;
+  border-radius: 5px;
+}
